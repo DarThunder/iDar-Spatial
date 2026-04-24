@@ -1,7 +1,7 @@
 local init = {}
 
-init.grid = require("iDar.Spatial.src.grid").new
-init.grid_3d = require("iDar.Spatial.src.grid_3d").new
-init.heuristics = require("iDar.Spatial.src.heuristics")
+init.grid = require("Spatial.grid").new
+init.grid_3d = require("Spatial.grid_3d").new
+init.heuristics = require("Spatial.heuristics")
 
 return init

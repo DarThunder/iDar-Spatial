@@ -50,7 +50,7 @@ Checks if a node is within bounds and not a wall.
 #### Example:
 
 ```lua
-local Spatial = require("iDar.Spatial.src.init")
+local Spatial = require("Spatial.init")
 
 -- Create a 10x10 grid allowing diagonals
 local map = Spatial.grid(10, 10, true)
@@ -124,7 +124,7 @@ The `heuristics` module provides pure math functions to estimate distances. Thes
 | **`manhattan(a, b)`**    |                 | **Standard.** Use for 4-way 2D movement.                       |
 | **`euclidean(a, b)`**    |                 | **Precise.** Use when movement angle is unrestricted.          |
 | **`octile(a, b)`**       |                 | **Optimized.** Use for 8-way 2D movement (allows diagonals). . |
-| **`chebyshev(a, b)`**    | $\max(          | \Delta x                                                       |
+| **`chebyshev(a, b)`**    | $\max           | \Delta x                                                       |
 | **`manhattan_3d(a, b)`** | $\sum           | \Delta axis                                                    |
 | **`euclidean_3d(a, b)`** |                 | **Flight.** Standard distance in 3D space.                     |
 

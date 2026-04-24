@@ -39,7 +39,7 @@ pacman -S idar-spatial
 If you insist on doing it manually (and breaking the standard):
 
 ```lua
--- Create directory /iDar/Spatial/src/
+-- Create directory /iDar/Spatial/
 -- Download init.lua, grid.lua, grid_3d.lua, heuristics.lua
 -- Pray you got the folder structure right.
 ```
@@ -49,7 +49,7 @@ If you insist on doing it manually (and breaking the standard):
 Initialize the library:
 
 ```lua
-local Spatial = require("iDar.Spatial.src.init")
+local Spatial = require("Spatial.init")
 
 ```
 

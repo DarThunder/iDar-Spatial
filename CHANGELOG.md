@@ -48,3 +48,9 @@ This major release finalizes the API for integration with **iDar-GenPath** and *
 
 - **Self-Reference Fix:** Fixed a bug in 3D neighbor generation where the center node $(0,0,0)$ was sometimes included as its own neighbor.
 - **Cost Precision:** Fixed floating-point precision issues when calculating cumulative costs for long diagonal paths.
+
+### v1.0.1
+
+#### Changed
+
+- Manifest updated for compatibility with SATD V2.6
